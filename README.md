@@ -22,4 +22,4 @@ Soy una apasionada de la **automatización de procesos, la integración de flujo
 ### 📫 Contacto profesional
 
 ¿Tienes un flujo de trabajo que quieras optimizar o una integración de IA que desees construir? ¡Hablemos!
-*   **Disponible para proyectos en:** [Upwork]([https://www.upwork.com](https://www.upwork.com/freelancers/~01ffb28782bf03332f))
+*   **Disponible para proyectos**
